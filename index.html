@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trendy Threads — Home</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Trendy Threads</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a>
+    </nav>
+  </header>
+
+<section class="hero">
+  <h2>Style Meets Comfort – Shop the Latest Trends</h2>
+</section>
+
+
+<main class="container">
+  <section class="products">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="product-list">
+      <!-- Reuse some product cards here from shop.html -->
+      <div class="product">
+        <img class="product-img" src="images/product9.jpg" alt="Winter Jacket" loading="lazy">
+        <div class="product-body">
+          <h3>Winter Jacket</h3>
+          <p>$70</p>
+          <div class="product-actions">
+            <button class="btn btn-primary add-to-cart" data-id="6">Add to Cart</button>
+            <button class="btn btn-ghost">View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product">
+        <img class="product-img" src="images/product10.jpg" alt="Floral Dress" loading="lazy">
+        <div class="product-body">
+          <h3>Floral Dress</h3>
+          <p>$45</p>
+          <div class="product-actions">
+            <button class="btn btn-primary add-to-cart" data-id="4">Add to Cart</button>
+            <button class="btn btn-ghost">View</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+  <footer>
+    <p>&copy; 2025 Trendy Threads. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

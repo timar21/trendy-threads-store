@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trendy Threads — Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">Trendy Threads</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="products">
+      <h2 class="section-title">Shop All</h2>
+
+      <div class="product-list">
+        <!-- make sure data-id matches ids used by your script.js PRODUCTS array (1..8) -->
+        <div class="product">
+          <img class="product-img" src="images/product1.jpg" alt="T-Shirt" loading="lazy">
+          <div class="product-body">
+            <h3>Classic T-Shirt</h3>
+            <p>$15</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="1">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <img class="product-img" src="images/product2.jpg" alt="Cozy Hoodie" loading="lazy">
+          <div class="product-body">
+            <h3>Cozy Hoodie</h3>
+            <p>$30</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="2">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <img class="product-img" src="images/product3.jpg" alt="Blue Jeans" loading="lazy">
+          <div class="product-body">
+            <h3>Blue Jeans</h3>
+            <p>$40</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="3">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <img class="product-img" src="images/product4.jpg" alt="Summer Dress" loading="lazy">
+          <div class="product-body">
+            <h3>Summer Dress</h3>
+            <p>$35</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="4">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <img class="product-img" src="images/product5.jpg" alt="Casual Sneakers" loading="lazy">
+          <div class="product-body">
+            <h3>Casual Sneakers</h3>
+            <p>$50</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="5">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <img class="product-img" src="images/product6.jpg" alt="Leather Jacket" loading="lazy">
+          <div class="product-body">
+            <h3>Leather Jacket</h3>
+            <p>$80</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="6">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <img class="product-img" src="images/product7.jpg" alt="Beanie" loading="lazy">
+          <div class="product-body">
+            <h3>Beanie</h3>
+            <p>$12</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="7">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <img class="product-img" src="images/product8.jpg" alt="Polo Shirt" loading="lazy">
+          <div class="product-body">
+            <h3>Polo Shirt</h3>
+            <p>$25</p>
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart" data-id="8">Add to Cart</button>
+              <button class="btn btn-ghost">View</button>
+            </div>
+          </div>
+        </div>
+      </div> <!-- .product-list -->
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Trendy Threads — All rights reserved</p>
+    </div>
+  </footer>
+
+  <!-- Keep your main script (handles add-to-cart etc.) -->
+  <script src="script.js"></script>
+</body>
+</html>
